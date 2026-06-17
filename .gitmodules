@@ -1,0 +1,24 @@
+[submodule "synapse-gateway"]
+	path = synapse-gateway
+	url = https://github.com/team-project-final/synapse-gateway.git
+[submodule "synapse-frontend"]
+	path = synapse-frontend
+	url = https://github.com/team-project-final/synapse-frontend.git
+[submodule "synapse-platform-svc"]
+	path = synapse-platform-svc
+	url = https://github.com/team-project-final/synapse-platform-svc.git
+[submodule "synapse-engagement-svc"]
+	path = synapse-engagement-svc
+	url = https://github.com/team-project-final/synapse-engagement-svc.git
+[submodule "synapse-knowledge-svc"]
+	path = synapse-knowledge-svc
+	url = https://github.com/team-project-final/synapse-knowledge-svc.git
+[submodule "synapse-learning-svc"]
+	path = synapse-learning-svc
+	url = https://github.com/team-project-final/synapse-learning-svc.git
+[submodule "synapse-shared"]
+	path = synapse-shared
+	url = https://github.com/team-project-final/synapse-shared.git
+[submodule "synapse-gitops"]
+	path = synapse-gitops
+	url = https://github.com/team-project-final/synapse-gitops.git
