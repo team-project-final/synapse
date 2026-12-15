@@ -1,6 +1,10 @@
 # Synapse
 
-Synapse는 AWS EKS 위에서 동작하는 학습(러닝) 플랫폼입니다. Flutter 프론트엔드, API Gateway,
+> **2026-12-16 운영 인계** · Synapse AWS 운영을 최소 6개월간 중단합니다. 자동 재개 일정은 없습니다.
+> [운영 인계서](https://github.com/team-project-final/synapse-gitops/blob/main/docs/superpowers/HANDOFF_2026-12-16.md)에서 시크릿 복구 기한과 재구축 순서를 확인하세요.
+> [작업 기록](https://github.com/team-project-final/documents/blob/main/docs/project-management/reports/aws-pause-2026-12-16.md) · [장애 대응](https://github.com/team-project-final/synapse-gitops/blob/main/docs/runbooks/troubleshooting-infra.md#10-장기-중단-후-재구축) · [로컬 개발](https://github.com/team-project-final/synapse-shared/blob/main/README.md)
+
+Synapse는 AWS EKS에 배포하도록 설계한 학습 플랫폼입니다. Flutter 프론트엔드, API Gateway,
 4개 백엔드 도메인 서비스, 공유 라이브러리, GitOps 배포 매니페스트로 구성된 마이크로서비스 아키텍처입니다.
 
 이 레포는 **엄브렐러(메타) 레포**로, 각 서비스/인프라 레포를 git submodule로 묶어둡니다.
